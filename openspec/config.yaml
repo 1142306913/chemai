@@ -1,4 +1,6 @@
 schema: spec-driven
+context: |
+  ChemAI agent — no-mistakes 流水线试跑验证。
 
 # Project context (optional)
 # This is shown to AI when creating artifacts.
