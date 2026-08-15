@@ -1,0 +1,10 @@
+# Graphify generated output (knowledge graph artifacts, cache, cost tracking)
+graphify-out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
